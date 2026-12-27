@@ -4,7 +4,7 @@ import { http, HttpRequest, HttpRequestMethod } from "@minecraft/server-net";
 // Suas configurações do Docker
 const CONFIG = {
     dockerHost: "debian.tail561849.ts.net",
-    apiKey: "b493d48364afe44d",
+    apiKey: "SUA_CHAVE_AQUI",
     solanaCommand: "heysolana",
     solanaUrl: "https://api.devnet.solana.com",
     bankWallet: "dadhcDXHiHDrWkT2Z4pSZyF6HWmHwQMG3HtGciwccVP",
